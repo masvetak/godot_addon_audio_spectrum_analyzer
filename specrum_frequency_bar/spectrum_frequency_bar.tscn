@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3 uid="uid://d4bw4w0p0ilh2"]
+
+[ext_resource type="StyleBox" uid="uid://dchmwnm7c4ej7" path="res://addons/godot_addon_audio_spectrum_analyzer/specrum_frequency_bar/theme/specrum_frequency_bar_background_stylebox.tres" id="1_jtnxt"]
+[ext_resource type="Script" uid="uid://b2hokprnoocd" path="res://addons/godot_addon_audio_spectrum_analyzer/specrum_frequency_bar/spectrum_frequency_bar.gd" id="1_x4yu1"]
+[ext_resource type="StyleBox" uid="uid://1adxec151bgk" path="res://addons/godot_addon_audio_spectrum_analyzer/specrum_frequency_bar/theme/specrum_frequency_bar_fill_stylebox.tres" id="2_s0wb2"]
+[ext_resource type="StyleBox" uid="uid://csrfn8ncex54p" path="res://addons/godot_addon_audio_spectrum_analyzer/specrum_frequency_bar/theme/specrum_frequency_bar_mirror_background_stylebox.tres" id="3_vqrlb"]
+[ext_resource type="StyleBox" uid="uid://dkgf0h7s2m7ju" path="res://addons/godot_addon_audio_spectrum_analyzer/specrum_frequency_bar/theme/specrum_frequency_bar_mirror_fill_stylebox.tres" id="4_br46h"]
+
+[node name="SpectrumFrequencyBar" type="VBoxContainer"]
+anchors_preset = -1
+anchor_right = 0.14814815
+anchor_bottom = 0.20833333
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+script = ExtResource("1_x4yu1")
+metadata/_edit_use_anchors_ = true
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/background = ExtResource("1_jtnxt")
+theme_override_styles/fill = ExtResource("2_s0wb2")
+fill_mode = 3
+show_percentage = false
+
+[node name="MirrorProgressBar" type="ProgressBar" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/background = ExtResource("3_vqrlb")
+theme_override_styles/fill = ExtResource("4_br46h")
+fill_mode = 2
+show_percentage = false
